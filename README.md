@@ -1,4 +1,4 @@
-# NEXORA — Full Stack Social Media Platform
+# NEXORA : Full Stack Social Media Platform
 
 **NEXORA** is a clean, minimal, responsive full-stack social media web application built with **HTML5, CSS3, Vanilla JavaScript, Node.js, Express.js, MongoDB, and Mongoose**. Developed as part of the **CodeAlpha Full Stack Development Internship**, it delivers complete authentication, social interactions, real-time feed updates, user discovery, bookmarking, and in-app notifications with zero frontend frameworks.
 
